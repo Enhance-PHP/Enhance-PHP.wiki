@@ -5,7 +5,7 @@ Enhance PHP is a lightweight Open Source PHP unit testing framework with support
 Get Started Now
 
 * [Download Enhance PHP](https://github.com/Enhance-PHP/Enhance-PHP/blob/master/EnhanceTestFramework.php) (1 file)
-* Read the [Quick Start Guide]
+* Read the [Quick Start Guide](https://github.com/Enhance-PHP/Enhance-PHP.wiki.git)
 
 Features
 
