@@ -45,6 +45,13 @@ Optional - you can specify the exact arguments to be matched on the call. If you
 
 The return value supplied will only be returned when the matching call is made. The mock will not error unless you call $mock->verifyExpectations();
 
+You can chain ->returns() calls and the return values will be returned in the order you supply, for example:
+
+    $mock->addExpectation(\Enhance\Expect::method('doSomething')->with('hello', 3, 'world')->
+        returns('Some Value')->returns('Second Value')->returns('Third Value')->times(3));
+
+On the first call, the mock will return 'Some Value', on the second call 'Second Value' and on the third call 'Third Value'.
+
 If you want to make a stub rather than a mock, call \Enhance\StubFactory::createStub(). You cannot call "verifyExpectations" on a Stub.
 Important note - Unexpected Calls
 
