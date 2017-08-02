@@ -1,7 +1,7 @@
 Scenario testing lets you repeat a test many times, with different input and expected outputs, without writing much code.
 
 If you find yourself repeating the same test multiple times, you might find that a scenario test will save you lots of lines of code. The example below replaces five individual tests with a single test that runs the five different scenarios.
-
+```php
     class ScenarioTestFixture extends \Enhance\TestFixture
     {
         public function addTwoNumbersWithScenariosExpectReturnValues()
@@ -16,3 +16,4 @@ If you find yourself repeating the same test multiple times, you might find that
             $scenario->VerifyExpectations();
         }
     }
+```
