@@ -45,11 +45,11 @@ As you can see, it is almost no additional effort and you get a report of your m
 If you need to pass arguments to the constructor of the class, you simply pass them to the proxy as an array, like this:
 ```php
 $target = \Enhance\Core::getCodeCoverageWrapper('ExampleClassWithConstructor', array(1, 'ArgumentTwo'));
-
+```
 Sample Output
 
 Method Coverage
-
+```php
     ExampleClass->addTwoNumbers Called 2 times
     ExampleAnotherClass->multiplyTwoNumbers Called 0 times
 ```
