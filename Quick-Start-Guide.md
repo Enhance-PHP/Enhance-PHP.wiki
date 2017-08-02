@@ -5,7 +5,7 @@ Download and unzip EnhanceTestFramework.php and put it somewhere so you can incl
 Your First Test
 
 Here is an example for your first test, with lots of comments to help you get started. You can copy this example into a .php file to try it out.
-
+```php
     // Include the test framework
     include_once('EnhanceTestFramework.php');
 
@@ -57,3 +57,4 @@ Here is an example for your first test, with lots of comments to help you get st
 
     // Run the tests
     \Enhance\Core::runTests();
+```
