@@ -9,8 +9,9 @@ You can use the built-in constants rather than magic strings:
 \Enhance\Core::runTests(\Enhance\TemplateType::Html);
 
 The available options are:
-
+```php
     \Enhance\TemplateType::Html
     \Enhance\TemplateType::Xml
     \Enhance\TemplateType::Cli
     \Enhance\TemplateType::Tap
+```
