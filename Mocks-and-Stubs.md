@@ -1,7 +1,7 @@
 Enhance PHP has built-in support for mocks and stubs. You can set up expectations and supply predictable return values.
 
 You can simply create a mock and then add an expectation and then check that the expectation has been met. Here is an example:
-
+```php
     class ExampleDependencyClassTests extends \Enhance\TestFixture
     {
             public function verifyWithAMock() 
@@ -18,7 +18,7 @@ You can simply create a mock and then add an expectation and then check that the
                     $mock->verifyExpectations();
             }
     }
-
+```
 The call to \Enhance\MockFactory::createMock just requires the name of the class you want to mock.
 
 The call to $mock->addExpectation takes in an expectation with the following aspects:
@@ -56,7 +56,7 @@ If you want to make a stub rather than a mock, call \Enhance\StubFactory::create
 Important note - Unexpected Calls
 
 With a mock, if a call is made to a method or property for which there is no expectation, an error will be thrown. If you want a method to be stubbed (i.e. not to be tracked so no errors are thrown) simply set a general expectation:
-
+```php
     $mock->addExpectation(\Enhance\Expect::method('getSomething'));
-
+```
 With a stub, you can make unexpected calls without errors.
