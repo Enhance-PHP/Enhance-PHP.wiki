@@ -1,10 +1,13 @@
 Installing Enhance PHP and writing your first test is really, really easy. It is probably the easiest unit testing framework to install for PHP, but this hasn't been clinically verified.
+
 Installation
 
 Download and unzip EnhanceTestFramework.php and put it somewhere so you can include it in your project.
+
 Your First Test
 
 Here is an example for your first test, with lots of comments to help you get started. You can copy this example into a .php file to try it out.
+
 ```php
     // Include the test framework
     include_once('EnhanceTestFramework.php');
