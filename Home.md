@@ -10,7 +10,7 @@ Get Started Now
 Features
 
 * Fast to get started
-* Reports in the format your want (CLI, HTML, TAP, XML)
+* Reports in the format you want (CLI, HTML, TAP, XML)
 * Built-in mocks and stubs
 * Write less code with scenarios
 
