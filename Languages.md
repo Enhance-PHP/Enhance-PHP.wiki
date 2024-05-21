@@ -1,6 +1,8 @@
 You can set the output language for Enhance PHP using the following snippet at the top of your page:
 
+```php
 \Enhance\Core::setLanguage(\Enhance\Language::Deutsch);
+```
 
 Thanks to the following translations:
 
